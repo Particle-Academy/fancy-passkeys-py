@@ -299,3 +299,18 @@ def test_registering_while_signed_in_as_somebody_else_is_refused() -> None:
     )
     assert (answer.status, answer.body["error"]["code"]) == (401, "verification_failed")
     assert app.world.credentials.find_by_id(device.id) is None
+
+
+def test_a_parser_that_runs_out_of_stack_is_a_refusal(monkeypatch: pytest.MonkeyPatch) -> None:
+    """How deep a body must nest before `json` gives up differs per Python (3.14 parses
+    any body under the size limit), so the error is raised here rather than provoked."""
+    from fancy_passkeys import PasskeyError, PasskeyErrorCode
+    from fancy_passkeys import http as passkeys_http
+
+    def gives_up(_body: object) -> object:
+        raise RecursionError
+
+    monkeypatch.setattr(passkeys_http.json, "loads", gives_up)
+    with pytest.raises(PasskeyError) as caught:
+        passkeys_http.read_body(b"[[]]")
+    assert caught.value.code == PasskeyErrorCode.INVALID_RESPONSE
