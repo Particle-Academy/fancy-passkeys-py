@@ -1,0 +1,19 @@
+fancy-passkeys
+Copyright (c) 2026 Particle Academy. MIT License, see LICENSE.
+
+This package contains no third-party code. It has one runtime dependency, which
+is installed next to it and brings three of its own. Checked on 2026-12-22:
+
+fido2 (python-fido2)
+  Version at the time     2.3.0, released 2026-12-08. Allowed range: >=2.3,<3
+  Licence                 BSD-2-Clause, Copyright (c) 2018 Yubico AB. It includes
+                          files under Apache-2.0 and a copy of the public suffix
+                          list under MPL-2.0; their texts ship with it.
+  Source                  https://github.com/Yubico/python-fido2
+  Used for                All WebAuthn verification
+
+Installed because fido2 needs them:
+
+cryptography              51.0.1, released 2026-12-04, Apache-2.0 OR BSD-3-Clause
+cffi                      2.1.1, released 2026-08-03, MIT-0 (not on PyPy)
+pycparser                 3.12, released 2026-10-22, BSD-3-Clause (with cffi)

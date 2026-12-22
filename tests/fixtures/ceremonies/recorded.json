@@ -1,0 +1,2031 @@
+{
+  "about": "Ceremonies by a software authenticator. The PHP, Node and Python packages owe each the same outcome.",
+  "cases": [
+    {
+      "name": "EdDSA: register",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVh3o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdFAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVkRFNBIHBhc3NrZXmkAQEDJyAGIVggo2IgCLpNEuYEzRSzuZzD8nw9VS5R9r42D7dTdCB7VTo",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+          "publicKey": "pAEBAycgBiFYIKNiIAi6TRLmBM0Us7mcw_J8PVUuUfa-Ng-3U3Qge1U6",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "EdDSA: sign in",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "publicKey": "pAEBAycgBiFYIKNiIAi6TRLmBM0Us7mcw_J8PVUuUfa-Ng-3U3Qge1U6",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "Ihr-T6GF-3y1lUF-yqzrLVkG2jHidWp1yk5QORiHgtzzIYZQrF_8qTXSn7T0ts8vjckkoFVlm6Bpx_DOar-1Cg",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+          "publicKey": "pAEBAycgBiFYIKNiIAi6TRLmBM0Us7mcw_J8PVUuUfa-Ng-3U3Qge1U6",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "EdDSA: signature by another key",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "publicKey": "pAEBAycgBiFYIKNiIAi6TRLmBM0Us7mcw_J8PVUuUfa-Ng-3U3Qge1U6",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "oXejOtQEKc1FMzjbP8UXqU8cq8yoO9VWuuSAEvgGcV4Si9xOi4b3bYq0YLUNsfflS-jheQZEn2MwwF3uylRgCw",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRWREU0EgcGFzc2tleQ",
+          "publicKey": "pAEBAycgBiFYIKNiIAi6TRLmBM0Us7mcw_J8PVUuUfa-Ng-3U3Qge1U6",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES256: register",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -7
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YViao3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdFAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTMjU2IHBhc3NrZXmlAQIDJiABIVggfsgfyUK8SmKDHnuCEIz_Sz_Ry2Z_fS6lSHHVRXBYnrgiWCD0V0oJ8d-kcy8vn1JRevkrvwARNDTNTtJY9NYE8Fgs3Q",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES256: sign in",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -7
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEQCIE04NqHbDWLpvwCUjKz_cJ_yN3cJhXZF8usRkDf7Zxz-AiAsuxlSHUE3kg5ssGqbPDpn-gtqn2N0ayiv61DPQtibYQ",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES256: signature by another key",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -7
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEYCIQDI938jmIvAAzdbHa3yE-74kVw7C24pOAOPhuaiOp-PsAIhANUAWKXp6Eaf83Cra1fb-HoJJBhKtwW7LBtViwKK2rM2",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES384: register",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -35
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVi7o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdFAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTMzg0IHBhc3NrZXmlAQIDOCIgAiFYMLZWLZ9A7kOuclqnpJb4mChngJpbW6OcoIZQcYrWV0SNBz_v_nFODN16vwO2jOF3PiJYMJaE35wGogsBlJgxZq6oCNqMGH8Masn0u2Ukr5i4mtqOuRSErCCMQqLCh0I4J42mGA",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+          "publicKey": "pQECAzgiIAIhWDC2Vi2fQO5DrnJap6SW-JgoZ4CaW1ujnKCGUHGK1ldEjQc_7_5xTgzder8Dtozhdz4iWDCWhN-cBqILAZSYMWauqAjajBh_DGrJ9LtlJK-YuJrajrkUhKwgjEKiwodCOCeNphg",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES384: sign in",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -35
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "publicKey": "pQECAzgiIAIhWDC2Vi2fQO5DrnJap6SW-JgoZ4CaW1ujnKCGUHGK1ldEjQc_7_5xTgzder8Dtozhdz4iWDCWhN-cBqILAZSYMWauqAjajBh_DGrJ9LtlJK-YuJrajrkUhKwgjEKiwodCOCeNphg",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MGYCMQCNVc84214GgUjMjzmPnqCOx0DNop0UoJAkbuyXyyGvfseZwROUek4JffGFe9-4qhgCMQCLPFSgKM3GpJs6AvGpstvGqVJ6BkmkxkUcb4VUjDLjwU5VYAADHgutQunO3MPppeQ",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+          "publicKey": "pQECAzgiIAIhWDC2Vi2fQO5DrnJap6SW-JgoZ4CaW1ujnKCGUHGK1ldEjQc_7_5xTgzder8Dtozhdz4iWDCWhN-cBqILAZSYMWauqAjajBh_DGrJ9LtlJK-YuJrajrkUhKwgjEKiwodCOCeNphg",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES384: signature by another key",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -35
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "publicKey": "pQECAzgiIAIhWDC2Vi2fQO5DrnJap6SW-JgoZ4CaW1ujnKCGUHGK1ldEjQc_7_5xTgzder8Dtozhdz4iWDCWhN-cBqILAZSYMWauqAjajBh_DGrJ9LtlJK-YuJrajrkUhKwgjEKiwodCOCeNphg",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MGQCMEkpd5piujhyrNtpE7iR1eGsq6HFa1yNkbBXPzDvTfe7VnJoA5zG9jcVoYWBnxAkKgIwUANwHaKHDC20YeKOcnYiJSWbQFmMQdoax55v3rBQMb9vuewu4z5aazWeu3N5YjWe",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMzODQgcGFzc2tleQ",
+          "publicKey": "pQECAzgiIAIhWDC2Vi2fQO5DrnJap6SW-JgoZ4CaW1ujnKCGUHGK1ldEjQc_7_5xTgzder8Dtozhdz4iWDCWhN-cBqILAZSYMWauqAjajBh_DGrJ9LtlJK-YuJrajrkUhKwgjEKiwodCOCeNphg",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES512: register",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -36
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDA",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01EQSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVjfo3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdFAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTNTEyIHBhc3NrZXmlAQIDOCMgAyFYQgAyc1maAe4W2SAjRmgXDfDiyt6SWd9aSzbmYJcvtvMevhcjN0GhxyrT-4RrqRchCINv0_DYBOZocmg3YanZwwpISSJYQgDrYXB4jpIEkx0aB02dt-h-tMaLnd6MRhlnGWs-sEfwu8NmFMOgr7zraiWrQQJjh7W5jcuywaQd_Dv4QDN_h0I3IQ",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+          "publicKey": "pQECAzgjIAMhWEIAMnNZmgHuFtkgI0ZoFw3w4sreklnfWks25mCXL7bzHr4XIzdBoccq0_uEa6kXIQiDb9Pw2ATmaHJoN2Gp2cMKSEkiWEIA62FweI6SBJMdGgdNnbfofrTGi53ejEYZZxlrPrBH8LvDZhTDoK-862olq0ECY4e1uY3LssGkHfw7-EAzf4dCNyE",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES512: sign in",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -36
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "publicKey": "pQECAzgjIAMhWEIAMnNZmgHuFtkgI0ZoFw3w4sreklnfWks25mCXL7bzHr4XIzdBoccq0_uEa6kXIQiDb9Pw2ATmaHJoN2Gp2cMKSEkiWEIA62FweI6SBJMdGgdNnbfofrTGi53ejEYZZxlrPrBH8LvDZhTDoK-862olq0ECY4e1uY3LssGkHfw7-EAzf4dCNyE",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MIGIAkIB80-cjhVqXYkn8lBXJcnyRTwr13_cJF2w3HdO9aCVu4Rcw_Fi6I66GAi_YY3KhwXRfUGdnPdbsygfeNfuGZxpCJsCQgDlAa5nwpR0dVTEOxiG8a-WDYk69mvtP-w1H7lWE6z0utnbdthuoBGINbAMLfhgTjcLU9ILWgDCn-lJHE1at_UtfA",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+          "publicKey": "pQECAzgjIAMhWEIAMnNZmgHuFtkgI0ZoFw3w4sreklnfWks25mCXL7bzHr4XIzdBoccq0_uEa6kXIQiDb9Pw2ATmaHJoN2Gp2cMKSEkiWEIA62FweI6SBJMdGgdNnbfofrTGi53ejEYZZxlrPrBH8LvDZhTDoK-862olq0ECY4e1uY3LssGkHfw7-EAzf4dCNyE",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "ES512: signature by another key",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -36
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "publicKey": "pQECAzgjIAMhWEIAMnNZmgHuFtkgI0ZoFw3w4sreklnfWks25mCXL7bzHr4XIzdBoccq0_uEa6kXIQiDb9Pw2ATmaHJoN2Gp2cMKSEkiWEIA62FweI6SBJMdGgdNnbfofrTGi53ejEYZZxlrPrBH8LvDZhTDoK-862olq0ECY4e1uY3LssGkHfw7-EAzf4dCNyE",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MIGIAkIBhWc0_NF-o7RuCZ6iguj8BN00O3Q0ih9YOSYYmaB27mKUBMeGmeYgnfExCorXa2ED9rcjQqYH6TmEaXT72UKR6IMCQgEFCVHbEKDlKX9iRdLblQ_JAeptEERxYmozk17UUIH_dnxAPCDG92pB5axcWmMI3KpCo2jFevz-spvxDPuK1OANfw",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVM1MTIgcGFzc2tleQ",
+          "publicKey": "pQECAzgjIAMhWEIAMnNZmgHuFtkgI0ZoFw3w4sreklnfWks25mCXL7bzHr4XIzdBoccq0_uEa6kXIQiDb9Pw2ATmaHJoN2Gp2cMKSEkiWEIA62FweI6SBJMdGgdNnbfofrTGi53ejEYZZxlrPrBH8LvDZhTDoK-862olq0ECY4e1uY3LssGkHfw7-EAzf4dCNyE",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "PS256: register",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -37
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVkBXKN5pvbur7mlXjeMEYA04nUeaC-rny0wqxPSElWGzhlHRQAAAAAAAAAAAAAAAAAAAAAAAAAAABZyZWNvcmRlZCBQUzI1NiBwYXNza2V5pAEDAzgkIFkBAOfgUxrR_v16W0DtukbLV7fOfKh-60W9dDbAO-Fe_qk40qLq726U_P1YIW__53qhl1XoqRRena5BX6YrFAHZ08SM2MVJJPtzMAnx6LojvR8xAW45esJrSvOZvcTdNl3-P7Oru9FPTKKLPvaaajXbqJnBi6Dl31lonSSHEJ47V1nU0I16C19ihWfDPDoRNocegIRXtMNJCT_HzoLvKldr3-Pzh2S_yxaBMK7yZLg1X0ZEUCuYKB3wIVIEjDGJJhxOion1YBVBWCktPrnNz_E4n2Zo_hPUqwum6qT6vjS9Vfocd1VolRQtRUO96BxsB6GjEIC5hSh7Ygj32mFstpUU4cshQwEAAQ",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+          "publicKey": "pAEDAzgkIFkBAOfgUxrR_v16W0DtukbLV7fOfKh-60W9dDbAO-Fe_qk40qLq726U_P1YIW__53qhl1XoqRRena5BX6YrFAHZ08SM2MVJJPtzMAnx6LojvR8xAW45esJrSvOZvcTdNl3-P7Oru9FPTKKLPvaaajXbqJnBi6Dl31lonSSHEJ47V1nU0I16C19ihWfDPDoRNocegIRXtMNJCT_HzoLvKldr3-Pzh2S_yxaBMK7yZLg1X0ZEUCuYKB3wIVIEjDGJJhxOion1YBVBWCktPrnNz_E4n2Zo_hPUqwum6qT6vjS9Vfocd1VolRQtRUO96BxsB6GjEIC5hSh7Ygj32mFstpUU4cshQwEAAQ",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "PS256: sign in",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -37
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "publicKey": "pAEDAzgkIFkBAOfgUxrR_v16W0DtukbLV7fOfKh-60W9dDbAO-Fe_qk40qLq726U_P1YIW__53qhl1XoqRRena5BX6YrFAHZ08SM2MVJJPtzMAnx6LojvR8xAW45esJrSvOZvcTdNl3-P7Oru9FPTKKLPvaaajXbqJnBi6Dl31lonSSHEJ47V1nU0I16C19ihWfDPDoRNocegIRXtMNJCT_HzoLvKldr3-Pzh2S_yxaBMK7yZLg1X0ZEUCuYKB3wIVIEjDGJJhxOion1YBVBWCktPrnNz_E4n2Zo_hPUqwum6qT6vjS9Vfocd1VolRQtRUO96BxsB6GjEIC5hSh7Ygj32mFstpUU4cshQwEAAQ",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "rcVohjiRYKf6ntW4yN6Ff_hi3yIym2CtfGogT5yBI-94sKgMdlewEJlZw-FUp19NGyYLhT98er1igVMFMlZKwZSliAPFKWaN0Tucl5x1sOAJ00j-UZeNkkstKtLUZwv6Mo3GkdVErd0B22kjjPZ6CKN0u4I5ciQShML527UD1nDHU0yYH_U5_ZPOrKEO5LNdGdFLXjJgseAzUvGAw-vILe-nmDrIDloNJU3yIRNw9NJ8R8oLHHdBbX2U9dgkQ59A1axFDjm_XqlQXzpgWvaX3NNBw9NuX9-KoNaLVs8WFwR8_boZ6l4mtSe1jlcc7bOAaTQxqfG7zXRCkADBpIOKZg",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+          "publicKey": "pAEDAzgkIFkBAOfgUxrR_v16W0DtukbLV7fOfKh-60W9dDbAO-Fe_qk40qLq726U_P1YIW__53qhl1XoqRRena5BX6YrFAHZ08SM2MVJJPtzMAnx6LojvR8xAW45esJrSvOZvcTdNl3-P7Oru9FPTKKLPvaaajXbqJnBi6Dl31lonSSHEJ47V1nU0I16C19ihWfDPDoRNocegIRXtMNJCT_HzoLvKldr3-Pzh2S_yxaBMK7yZLg1X0ZEUCuYKB3wIVIEjDGJJhxOion1YBVBWCktPrnNz_E4n2Zo_hPUqwum6qT6vjS9Vfocd1VolRQtRUO96BxsB6GjEIC5hSh7Ygj32mFstpUU4cshQwEAAQ",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "PS256: signature by another key",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -37
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "publicKey": "pAEDAzgkIFkBAOfgUxrR_v16W0DtukbLV7fOfKh-60W9dDbAO-Fe_qk40qLq726U_P1YIW__53qhl1XoqRRena5BX6YrFAHZ08SM2MVJJPtzMAnx6LojvR8xAW45esJrSvOZvcTdNl3-P7Oru9FPTKKLPvaaajXbqJnBi6Dl31lonSSHEJ47V1nU0I16C19ihWfDPDoRNocegIRXtMNJCT_HzoLvKldr3-Pzh2S_yxaBMK7yZLg1X0ZEUCuYKB3wIVIEjDGJJhxOion1YBVBWCktPrnNz_E4n2Zo_hPUqwum6qT6vjS9Vfocd1VolRQtRUO96BxsB6GjEIC5hSh7Ygj32mFstpUU4cshQwEAAQ",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "dNapmzAC6M3Wx-6lBpHrPQzER8w7t3UIQMlVjylxJ08Q3JjcIU8IOO3219SQZZbSZU4xJ0qsH7o2OV8C59PNUdD7scrplAp6L3ED1zlS2r2gn80J3YruCMKzYFvNw_tye09O1i-Bn1hdt466u_92Pas_CB7Ls5Cln4NUL0Scy_oV8wos84utzVBL6YeI6hrcdnnIQQ_ScqlLer6xtckY4apmP3GoEX308QkfwbFqvcRnbH2Jn3-yYZrX2_XyMjxeK-ngXbQEytXQrUG_mXk5REpdpZZofnTMMb7p1_PxwvRBRnQXtpzTEnjhLSYwV_EShRVY1HfyNc_BJbd6q75mAA",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgUFMyNTYgcGFzc2tleQ",
+          "publicKey": "pAEDAzgkIFkBAOfgUxrR_v16W0DtukbLV7fOfKh-60W9dDbAO-Fe_qk40qLq726U_P1YIW__53qhl1XoqRRena5BX6YrFAHZ08SM2MVJJPtzMAnx6LojvR8xAW45esJrSvOZvcTdNl3-P7Oru9FPTKKLPvaaajXbqJnBi6Dl31lonSSHEJ47V1nU0I16C19ihWfDPDoRNocegIRXtMNJCT_HzoLvKldr3-Pzh2S_yxaBMK7yZLg1X0ZEUCuYKB3wIVIEjDGJJhxOion1YBVBWCktPrnNz_E4n2Zo_hPUqwum6qT6vjS9Vfocd1VolRQtRUO96BxsB6GjEIC5hSh7Ygj32mFstpUU4cshQwEAAQ",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "RS256: register",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YVkBXaN5pvbur7mlXjeMEYA04nUeaC-rny0wqxPSElWGzhlHRQAAAAAAAAAAAAAAAAAAAAAAAAAAABZyZWNvcmRlZCBSUzI1NiBwYXNza2V5pAEDAzkBACBZAQDyeb9GLQYNtFmNNkPwHwQp7Dzq2btzaM0zKaDLITgyQCBmV_i8ogNjS3aFy8wZHt-5N93G4XxVw2klwp_2Nolt-pI6gBDatxNQZLHLqcmeNbsixy6QOJRlZ5t_wCwkZvR-bevG7Sb7QACQie2vAgh07tSA42DBp7Kr4WBgu1AtL6PF5zsAIZCdTGxOzdoglMLLEkMi9nmekSOggKRpOYFRSXQ8Rzrtuw0l8fXZQghDWwY2wQJZNvlKPJ6bIkX6uyI6JosY-lQuc9PhKzD-eOQ0duYXaK5vodqCZGUR8o-xRMKMCEgVXYjpHgTaz_uDZ9-L8Np6AVYYFbCRW2HoQDwfIUMBAAE",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+          "publicKey": "pAEDAzkBACBZAQDyeb9GLQYNtFmNNkPwHwQp7Dzq2btzaM0zKaDLITgyQCBmV_i8ogNjS3aFy8wZHt-5N93G4XxVw2klwp_2Nolt-pI6gBDatxNQZLHLqcmeNbsixy6QOJRlZ5t_wCwkZvR-bevG7Sb7QACQie2vAgh07tSA42DBp7Kr4WBgu1AtL6PF5zsAIZCdTGxOzdoglMLLEkMi9nmekSOggKRpOYFRSXQ8Rzrtuw0l8fXZQghDWwY2wQJZNvlKPJ6bIkX6uyI6JosY-lQuc9PhKzD-eOQ0duYXaK5vodqCZGUR8o-xRMKMCEgVXYjpHgTaz_uDZ9-L8Np6AVYYFbCRW2HoQDwfIUMBAAE",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "RS256: sign in",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "publicKey": "pAEDAzkBACBZAQDyeb9GLQYNtFmNNkPwHwQp7Dzq2btzaM0zKaDLITgyQCBmV_i8ogNjS3aFy8wZHt-5N93G4XxVw2klwp_2Nolt-pI6gBDatxNQZLHLqcmeNbsixy6QOJRlZ5t_wCwkZvR-bevG7Sb7QACQie2vAgh07tSA42DBp7Kr4WBgu1AtL6PF5zsAIZCdTGxOzdoglMLLEkMi9nmekSOggKRpOYFRSXQ8Rzrtuw0l8fXZQghDWwY2wQJZNvlKPJ6bIkX6uyI6JosY-lQuc9PhKzD-eOQ0duYXaK5vodqCZGUR8o-xRMKMCEgVXYjpHgTaz_uDZ9-L8Np6AVYYFbCRW2HoQDwfIUMBAAE",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "JomxFFMnfwvmPSL1ew3lqfgEBvxTeWZLpl7gdEbuSSmT9xee16CO7ljkR7fOAZh3DGep7nQxF-K5-8wmJixcinQjsbjFj-8PjABr40Jtw6AB5gS2QvTNmjSIJBeBG2fSWvI2H57oJiKZvohXKcXoTcekafmkcs5lMPMpWHkowxTrzEQ8H9NN9h1l10JIIyT4pKei55voXPTJ5qKoQvrvmrkb0HtVfIQtX8dwagQVAh8n1ZCdOSx2aB8XL28Um3R6gOxwy-Ah0oq-eBmZQHWRiGkajyCY5PxZ2Fmc-GmTm_YUzeXF4j73udazKaIESd2KptnGVUIADqvcC7kBcpMUJQ",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+          "publicKey": "pAEDAzkBACBZAQDyeb9GLQYNtFmNNkPwHwQp7Dzq2btzaM0zKaDLITgyQCBmV_i8ogNjS3aFy8wZHt-5N93G4XxVw2klwp_2Nolt-pI6gBDatxNQZLHLqcmeNbsixy6QOJRlZ5t_wCwkZvR-bevG7Sb7QACQie2vAgh07tSA42DBp7Kr4WBgu1AtL6PF5zsAIZCdTGxOzdoglMLLEkMi9nmekSOggKRpOYFRSXQ8Rzrtuw0l8fXZQghDWwY2wQJZNvlKPJ6bIkX6uyI6JosY-lQuc9PhKzD-eOQ0duYXaK5vodqCZGUR8o-xRMKMCEgVXYjpHgTaz_uDZ9-L8Np6AVYYFbCRW2HoQDwfIUMBAAE",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "RS256: signature by another key",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "publicKey": "pAEDAzkBACBZAQDyeb9GLQYNtFmNNkPwHwQp7Dzq2btzaM0zKaDLITgyQCBmV_i8ogNjS3aFy8wZHt-5N93G4XxVw2klwp_2Nolt-pI6gBDatxNQZLHLqcmeNbsixy6QOJRlZ5t_wCwkZvR-bevG7Sb7QACQie2vAgh07tSA42DBp7Kr4WBgu1AtL6PF5zsAIZCdTGxOzdoglMLLEkMi9nmekSOggKRpOYFRSXQ8Rzrtuw0l8fXZQghDWwY2wQJZNvlKPJ6bIkX6uyI6JosY-lQuc9PhKzD-eOQ0duYXaK5vodqCZGUR8o-xRMKMCEgVXYjpHgTaz_uDZ9-L8Np6AVYYFbCRW2HoQDwfIUMBAAE",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "UWsLHl39Mo_EQiI7bYK7jI5oXyI9x-6lTDECyZUDUJv1DSRC2nbICOXracqzAngCJ7eHr6xjI92hw8mhSS9fvN_D9NlN1wa0f-5XpoGHX2hEKqqZ3fM5juZiZCgfgXCbHbMa2RDzLFyMvvihA8b-EDxP0BJGn4OS1hqpKSqQvKTGtep8ZDciEfvIwmMKzJ2OsDZF81wOepDWxyCllG1ultPyKD6XXptjqo-pRjprD22l0S2HFDq-Xkz01ZHs0tdVZfYGHgxP818_UO-amCRyxm6_5LZ7c52Wau9wwEtzy5SgGDU1Oifag0xOUhHBk-8e0a3MK9-_l-ikvAnYgmWizw",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgUlMyNTYgcGFzc2tleQ",
+          "publicKey": "pAEDAzkBACBZAQDyeb9GLQYNtFmNNkPwHwQp7Dzq2btzaM0zKaDLITgyQCBmV_i8ogNjS3aFy8wZHt-5N93G4XxVw2klwp_2Nolt-pI6gBDatxNQZLHLqcmeNbsixy6QOJRlZ5t_wCwkZvR-bevG7Sb7QACQie2vAgh07tSA42DBp7Kr4WBgu1AtL6PF5zsAIZCdTGxOzdoglMLLEkMi9nmekSOggKRpOYFRSXQ8Rzrtuw0l8fXZQghDWwY2wQJZNvlKPJ6bIkX6uyI6JosY-lQuc9PhKzD-eOQ0duYXaK5vodqCZGUR8o-xRMKMCEgVXYjpHgTaz_uDZ9-L8Np6AVYYFbCRW2HoQDwfIUMBAAE",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "register a synced passkey",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YViao3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUddAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTMjU2IHBhc3NrZXmlAQIDJiABIVggfsgfyUK8SmKDHnuCEIz_Sz_Ry2Z_fS6lSHHVRXBYnrgiWCD0V0oJ8d-kcy8vn1JRevkrvwARNDTNTtJY9NYE8Fgs3Q",
+          "transports": [
+            "hybrid",
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "hybrid",
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": true,
+          "backupEligible": true,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "register without user verification",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDE",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ERSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YViao3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdBAAAAAwAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTMjU2IHBhc3NrZXmlAQIDJiABIVggfsgfyUK8SmKDHnuCEIz_Sz_Ry2Z_fS6lSHHVRXBYnrgiWCD0V0oJ8d-kcy8vn1JRevkrvwARNDTNTtJY9NYE8Fgs3Q",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 3,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": false,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "register a passkey that is taken",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "Ym9iLWhhbmRsZS0zMi1ieXRlcy1sb25nLXh4eHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YViao3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdFAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTMjU2IHBhc3NrZXmlAQIDJiABIVggfsgfyUK8SmKDHnuCEIz_Sz_Ry2Z_fS6lSHHVRXBYnrgiWCD0V0oJ8d-kcy8vn1JRevkrvwARNDTNTtJY9NYE8Fgs3Q",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "credential_already_registered",
+        "status": 409,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "Ym9iLWhhbmRsZS0zMi1ieXRlcy1sb25nLXh4eHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "register from another origin",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXZpbC5leGFtcGxlIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YViao3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdFAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTMjU2IHBhc3NrZXmlAQIDJiABIVggfsgfyUK8SmKDHnuCEIz_Sz_Ry2Z_fS6lSHHVRXBYnrgiWCD0V0oJ8d-kcy8vn1JRevkrvwARNDTNTtJY9NYE8Fgs3Q",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "origin_not_allowed",
+        "status": 400,
+        "stored": null
+      }
+    },
+    {
+      "name": "register without user presence",
+      "ceremony": "registration",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {
+          "credProps": {
+            "rk": true
+          }
+        },
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uY3JlYXRlIiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "attestationObject": "o2NmbXRkbm9uZWdhdHRTdG10oGhhdXRoRGF0YViao3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUdEAAAAAAAAAAAAAAAAAAAAAAAAAAAAFnJlY29yZGVkIEVTMjU2IHBhc3NrZXmlAQIDJiABIVggfsgfyUK8SmKDHnuCEIz_Sz_Ry2Z_fS6lSHHVRXBYnrgiWCD0V0oJ8d-kcy8vn1JRevkrvwARNDTNTtJY9NYE8Fgs3Q",
+          "transports": [
+            "internal"
+          ]
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": null
+      }
+    },
+    {
+      "name": "sign in with a synced passkey, no counter",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": true,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcdAAAAAA",
+          "signature": "MEUCID2oyYBYbc4P6HvtYMFy4r0rr2A-MGNYrphmo6PFo5viAiEA_IdDXevmiCmPuE0QaJporusT9ySoZNGmZ_9vSFJZxgY",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": true,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "sign in without user verification",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcBAAAACQ",
+          "signature": "MEUCIQD2N12c1423HF8aUyqhAwDVQuqqVUNPLt3qP99b09DoygIgCQqtz_QeESdezAZa1TaoMegTLfkCu__H48X6XWQTp2I",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "sign in for the expected account",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEUCIECHf3l3FHeGInW__MGTv-H3cOTE_pYx-vKmgaHMPfERAiEAz8FKmZZm8VhYtbbjOV8KtX6Krvhi3iFhaJbxjCyTPsU",
+          "userHandle": null
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "sign in for another account",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": "Ym9iLWhhbmRsZS0zMi1ieXRlcy1sb25nLXh4eHh4eHg",
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEQCIBEqFkix3XLppLgLmgXW_GoYeO77ur27Q9G2yFMkc7DOAiAFUUa9le_3T7ldmpMIJIL__SycsHDBfAHY4Aq5Dj4Qng",
+          "userHandle": null
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "sign in naming another account",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEUCIEd4Tc-leZTaxgr3DrSZI78cfg216mniRUhi94QbjdJtAiEA-JvJc6ZtMTs8dLfe7MkgLhPBI9ejyRhtABnF9hM0bH0",
+          "userHandle": "Ym9iLWhhbmRsZS0zMi1ieXRlcy1sb25nLXh4eHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "sign in with a passkey nobody stored",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": null,
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEYCIQCQ48uZg_H_qY4TWjbmod7iWYoBWm7E4VH6QEd1ycRInwIhAKh4jlATNmaLEpz3MUXMvdKSQI8sw0cs6qXnt202qkf5",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": null
+      }
+    },
+    {
+      "name": "sign in from another origin",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDI",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 0,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ESSIsIm9yaWdpbiI6Imh0dHBzOi8vZXZpbC5leGFtcGxlIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEYCIQDDbcxf3Y4LcncegT5LLPsFhxHKIuXqJKiFwhQGEmorbAIhAJo_H-aKvgWdqhAyd6wt-HYY45O3luQcnsLR3WeQaVQn",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "origin_not_allowed",
+        "status": 400,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 0,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": null
+        }
+      }
+    },
+    {
+      "name": "sign in from another origin, passkey nobody stored",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDM",
+      "userHandle": null,
+      "stored": null,
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ETSIsIm9yaWdpbiI6Imh0dHBzOi8vZXZpbC5leGFtcGxlIiwiY3Jvc3NPcmlnaW4iOmZhbHNlfQ",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEUCIQDU_MaxWXl5v2qxERuPZUSrpHARIpdhDz4g3hzkiql5XAIgAd6kv71rytiIXefaU-nhRbHOdv8hWu8bDfhRU3EZ5_E",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "origin_not_allowed",
+        "status": 400,
+        "stored": null
+      }
+    },
+    {
+      "name": "sign count that stands still",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDM",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 9,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ETSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAACQ",
+          "signature": "MEUCIBrJmPX5F3xyXn_VL-Qy5KXxIQKONnQUPNCjpoNx6MBRAiEAppnef2tPa-xUr5M7jQIDKx7bAFlnNVR0EXPgtNewRVM",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": "2027-01-15T08:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "sign count that goes back",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "reject",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDM",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 9,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ETSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABA",
+          "signature": "MEUCIGK89m2wXBPSLjYMYzbs2VJd-osck2btbsg-iCkOhr86AiEAp_97fvsm6kmM3Z3JU6XO2TeuXBcf94ihNazg48FDvfA",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": false,
+        "error": "verification_failed",
+        "status": 401,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 9,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": null,
+          "clonedAt": "2027-01-15T08:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "sign count that goes back, log-only",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "log-only",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDM",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 9,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ETSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABA",
+          "signature": "MEUCIQCB_msH4yCfA3e1TQx8D0OBNThNb6sgkBOrCY67NrccGgIgF6N0ReZHvrQbEhWMbsRwrcooFrAJInC7TApVTPna5-k",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 4,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": "2027-01-15T08:00:00.000Z"
+        }
+      }
+    },
+    {
+      "name": "sign count that goes back, ignore",
+      "ceremony": "authentication",
+      "policy": {
+        "userVerification": "preferred",
+        "counterPolicy": "ignore",
+        "algorithms": [
+          -8,
+          -7,
+          -257
+        ]
+      },
+      "challenge": "cmVjb3JkZWQgY2hhbGxlbmdlIG51bWJlciAwMDAwMDM",
+      "userHandle": null,
+      "stored": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+        "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+        "signCount": 9,
+        "transports": [
+          "internal"
+        ],
+        "aaguid": "00000000-0000-0000-0000-000000000000",
+        "backedUp": false,
+        "backupEligible": false,
+        "uvInitialized": true,
+        "attestationFormat": "none",
+        "createdAt": "2027-01-15T08:00:00.000Z"
+      },
+      "response": {
+        "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "rawId": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+        "type": "public-key",
+        "authenticatorAttachment": "platform",
+        "clientExtensionResults": {},
+        "response": {
+          "clientDataJSON": "eyJ0eXBlIjoid2ViYXV0aG4uZ2V0IiwiY2hhbGxlbmdlIjoiY21WamIzSmtaV1FnWTJoaGJHeGxibWRsSUc1MWJXSmxjaUF3TURBd01ETSIsIm9yaWdpbiI6Imh0dHBzOi8vZXhhbXBsZS5jb20iLCJjcm9zc09yaWdpbiI6ZmFsc2V9",
+          "authenticatorData": "o3mm9u6vuaVeN4wRgDTidR5oL6ufLTCrE9ISVYbOGUcFAAAABA",
+          "signature": "MEUCIQDH_4_ZWulXxA3vmcpbYk3ZGaEB_EaUwTVMDEy_vEi3MQIgM0bfpXwAcJo8ZLHrC9yHLYHkm82nL51xWQTh0-pzqWg",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg"
+        }
+      },
+      "expected": {
+        "accepted": true,
+        "stored": {
+          "id": "cmVjb3JkZWQgRVMyNTYgcGFzc2tleQ",
+          "publicKey": "pQECAyYgASFYIH7IH8lCvEpigx57ghCM_0s_0ctmf30upUhx1UVwWJ64Ilgg9FdKCfHfpHMvL59SUXr5K78AETQ0zU7SWPTWBPBYLN0",
+          "userHandle": "YWxpY2UtaGFuZGxlLTMyLWJ5dGVzLWxvbmcteHh4eHg",
+          "signCount": 4,
+          "transports": [
+            "internal"
+          ],
+          "aaguid": "00000000-0000-0000-0000-000000000000",
+          "backedUp": false,
+          "backupEligible": false,
+          "uvInitialized": true,
+          "attestationFormat": "none",
+          "createdAt": "2027-01-15T08:00:00.000Z",
+          "lastUsedAt": "2027-01-15T08:00:00.000Z",
+          "clonedAt": null
+        }
+      }
+    }
+  ]
+}

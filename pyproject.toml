@@ -1,0 +1,85 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+# The repository is `fancy-passkeys-py`; the distribution drops the suffix, like
+# every other Python package in the kit (publishing.md).
+name = "fancy-passkeys"
+version = "0.1.0"
+description = "Passkey (WebAuthn) registration, sign-in and management for any Python web framework: single-use challenges, copy detection, and errors that tell a stranger nothing. Verification by python-fido2."
+readme = "README.md"
+# Matches every other Python package in the kit.
+requires-python = ">=3.11"
+# PEP 639: an SPDX expression, and NO license classifier.
+license = "MIT"
+license-files = ["LICENSE", "NOTICE"]
+authors = [{ name = "Particle Academy" }]
+keywords = [
+    "passkeys",
+    "webauthn",
+    "fido2",
+    "authentication",
+    "passwordless",
+    "login",
+    "fancy",
+    "particle-academy",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Security",
+    "Typing :: Typed",
+]
+
+# The ONE runtime dependency, approved for this package only. It does all WebAuthn
+# verification. 2.3 is the first release that refuses algorithms we did not offer and
+# lets us refuse cross-origin responses. NOTICE lists what it brings along.
+dependencies = ["fido2>=2.3,<3"]
+
+[project.urls]
+Homepage = "https://github.com/Particle-Academy/fancy-passkeys-py"
+Issues = "https://github.com/Particle-Academy/fancy-passkeys-py/issues"
+Source = "https://github.com/Particle-Academy/fancy-passkeys-py"
+
+[dependency-groups]
+test = ["pytest>=8.0"]
+lint = ["ruff>=0.16"]
+typecheck = ["mypy>=1.11"]
+dev = [{ include-group = "test" }, { include-group = "lint" }, { include-group = "typecheck" }]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/fancy_passkeys"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/scripts", "/README.md", "/CHANGELOG.md", "/AGENTS.md", "/LICENSE", "/NOTICE"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["tests"]
+# importlib mode pairs with src-layout: the tests exercise the INSTALLED package.
+addopts = "--import-mode=importlib -ra"
+filterwarnings = ["error"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "RUF", "N", "C4", "PT"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["PT011", "PT012", "PT018", "RUF001"]
+"tests/sabotage.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+packages = ["fancy_passkeys"]
+mypy_path = "src"
+strict = true
