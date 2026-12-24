@@ -17,10 +17,10 @@ npm install @particle-academy/fancy-passkeys-ui @simplewebauthn/browser
 
 ## Find it on the Fancy MCP server
 
-Not listed on the Fancy MCP catalog server
-(`https://ui.particle.academy/mcp`, MCP id `fancy-ui`) yet; it appears there
-once published. Look for it later with `search-backend-packages` (stack
-`python`).
+The catalog server is `https://ui.particle.academy/mcp` (streamable HTTP, no API
+key; MCP id `fancy-ui`). This package is the registry entry `fancy-passkeys-py`. Find it with
+`search-backend-packages` (stack `python`), and get the exact command with
+`install-instructions`.
 
 ## Wire it up
 
